@@ -10,4 +10,4 @@
 Here's a [Fritzing](fritzing.org) diagram of the connected parts:
 ![Fritzing diagram](https://github.com/ausrius/raspberry_temperature_alarm/blob/master/temperature_alarm_bb.jpg)
 
-All you need now is to install the software and run it.
+All you need now is to [install the Software](https://github.com/ausrius/raspberry_temperature_alarm/wiki/Software) and run it.
