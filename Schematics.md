@@ -7,5 +7,7 @@
 * and some other minor stuff: an NPN transistor (I used [BC546B](https://www.onsemi.com/pub/Collateral/BC546-D.PDF) just because it was lying around) with a 22 kOhm resistor attached to its Gate; a 220 ohm resistor to attach an LED; and a [Breadboard](https://thepihut.com/blogs/raspberry-pi-tutorials/27968772-turning-on-an-led-with-your-raspberry-pis-gpio-pins) to bind them all.
 
 # Connections
-Here's a Fritzing diagram of the connected parts:
-![Fritzing diagram](raspberry_temperature_alarm/temperature_alarm_bb.jpg)
+Here's a [Fritzing](fritzing.org) diagram of the connected parts:
+![Fritzing diagram](https://github.com/ausrius/raspberry_temperature_alarm/blob/master/temperature_alarm_bb.jpg)
+
+All you need now is to install the software and run it.
