@@ -8,3 +8,4 @@
 
 # Connections
 Here's a Fritzing diagram of the connected parts:
+![Fritzing diagram](raspberry_temperature_alarm/temperature_alarm_bb.jpg)
