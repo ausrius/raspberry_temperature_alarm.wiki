@@ -5,6 +5,13 @@ It is used to store temperature values (and time, and location) on a remote serv
 All I need from you is to **create a MySQL database called "temperature"**, open a firewall so that Raspberry can access it, and give full rights to some database user so that Raspberry can create a necessary table there. Ideally the user is called "pi" with a password "lame", otherwise you'll have to specify the values on the command line of the python program. And **remember the IP address of the server**.
 
 ## Python modules
+
+### MySQL client library
+
+Python will need this to access the DB:
+
+`sudo apt-get install python-mysqldb`
+
 ### Inter-integrated Circuit (i2c) communication
 Raspberry has no analog inputs so we need the Analog-Digital Converter (ADC) to read the temperature sensor.
 To communicate with another integrated circuit (the ADC) we need to enable a special i2c device on the Raspberry. Therefore, **edit the /boot/config.txt** file and make sure you have this line un-commented:
